@@ -1,22 +1,22 @@
 {
   "manifestVersion": 1,
-  "id": "plugin_template",
-  "name": "Plugin Template",
-  "author": "remnote",
-  "repoUrl": "",
+  "id": "bible-inserter",
+  "name": "Bible Verse Inserter (성경 구절 삽입)",
+  "author": "kjchoi",
+  "repoUrl": "https://github.com/kwangjunchoi9178-dotcom/remnote-bible-inserter",
   "version": {
     "major": 0,
     "minor": 0,
     "patch": 1
   },
   "theme": [],
-  "enableOnMobile": false,
-  "description": "",
+  "enableOnMobile": true,
+  "description": "성경 구절을 참조로 삽입 (개역/ESV)",
   "requestNative": false,
   "requiredScopes": [
     {
       "type": "All",
-      "level": "Read"
+      "level": "ReadCreateModifyDelete"
     }
   ]
 }
